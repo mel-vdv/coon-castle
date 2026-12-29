@@ -30,6 +30,7 @@ import { ChronologieComponent } from './chronologie/chronologie.component';
 import { AdoptantComponent } from './adoptant/adoptant.component';
 import { ChatonsDispoComponent } from './chatons-dispo/chatons-dispo.component';
 import { FichePersoComponent } from './fiche-perso/fiche-perso.component';
+import { AdoptesComponent } from './adoptes/adoptes.component';
 
 import { TranslateLoader, TranslateModule } from '@ngx-translate/core';
 import { TranslateHttpLoader } from '@ngx-translate/http-loader';
@@ -83,7 +84,8 @@ import { ScullyLibModule } from '@scullyio/ng-lib';
     ZoomComponent,
     PhiloComponent,
     ChronologieComponent,
-    AdoptantComponent
+    AdoptantComponent,
+    AdoptesComponent
   ],
   imports: [
     BrowserModule,

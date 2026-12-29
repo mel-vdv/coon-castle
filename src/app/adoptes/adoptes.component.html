@@ -1,0 +1,25 @@
+<div class="container">
+    <div class="chatons">
+       <h1>
+            <img src="assets/images/filigrane-g.png" alt="filigrane">
+            Que sont-ils devenus ? 
+            <img src="assets/images/filigrane-d.png" alt="filigrane">
+        </h1>
+        <div class="ventes">
+            <div *ngFor="let chaton of chatonsAdoptes">
+                <div class="name">{{chaton.nom}}</div>
+                <div class="container-photo" (click)="navigate(chaton.nom)">
+                    <img src="assets/images/cadre-sticker.png" alt="cadre">
+                    <img [src]="'assets/images/chats/' + chaton.nom + '/' + chaton.nom + '-main.png'" alt="photo-chat" >
+                </div>
+                <img [src]="'assets/images/tampon-' + chaton.statut + '.png'" alt="tampon">
+                <div class="sexe">{{ chaton.sexe | translate }}</div>
+                <div>{{chaton.robe}}</div>
+                <button (click)="navigate(chaton.nom)">
+                    <img src="assets/images/emprunte-gold.png" alt="emprunte">
+                    {{ 'voir-details' | translate}}
+                </button>
+            </div>
+        </div>
+    </div>
+</div>

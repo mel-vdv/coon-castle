@@ -1,8 +1,8 @@
 export const VARIABLES = {
     //wedding
-    chatterieMariage : "Wind of Coon",
-    nombreChatons : 5,
-    timing: ["fin juillet 2026", "fin septembre 2026", "fin 2026"],
+    chatterieMariage : "de Mourrefrais",
+    nombreChatons : 4,
+    timing: ["octobre 2026", "fin décembre 2026", "fin mars 2027"],
     tarifM: 2000,
     tarifF: 1800,
     // place :

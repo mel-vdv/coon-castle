@@ -21,8 +21,8 @@ export class WeddingsComponent implements OnInit {
   }
 
   ngOnInit(): void {
-    this.femelle = listeChats.find( (c: Chat) => c.nom === "udaipur")!;
-    this.male = listeChats.find( (c: Chat) => c.nom === "uragon")!;
+    this.femelle = listeChats.find( (c: Chat) => c.nom === "artémis")!;
+    this.male = listeChats.find( (c: Chat) => c.nom === "yakomo")!;
   }
 
   navigate(nom: string) {

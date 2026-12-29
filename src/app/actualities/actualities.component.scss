@@ -11,7 +11,7 @@ button, input {
     display: block;
 }
 
-button:hover {
+button:hover, input  {
     background-color: white;
     color: $rouge !important;
 }
