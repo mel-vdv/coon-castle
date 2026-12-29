@@ -1,7 +1,7 @@
 <div class="container">
     <!--<p [innerHTML]="'pub-naissances' | translate"></p>-->
-    <p>Nos chatons ne sont plus disponibles... Prochain mariage prévu fin juillet 2026 !</p>
-    <button *ngIf="!inscr && !message" (click)="inscr = true">S'inscrire sur liste d'attente pour les prochaines portées</button>
+    <p>Des naissances ont eu lieu en décembre 2026... Prochain départ dans les familles fin mars 2027 !</p>
+    <button *ngIf="!inscr && !message" (click)="inscr = true">Laissez votre email pour être contactés : </button>
     <div id="x">
             <input *ngIf="inscr" type="email" name="email" id="email" placeholder="Email" [(ngModel)]="email">
             <button *ngIf="inscr" (click)="listeattente()">OK</button>
